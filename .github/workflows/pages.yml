@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   deploy:
-    runs-on: ubuntu-24.04-arm
+    runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -59,3 +59,5 @@ jobs:
 
 # Fresh deployment after the previous Pages sync timed out.
 
+
+# Retry publishing the eufyMake update.
